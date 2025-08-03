@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+h1 {
+    color:darkred;
+    background-color: black;
+}
+/* there is another methods to add color */
+
+h2 {
+    color:rgb(255,0,0);
+    background-color:rgba(0,0,0,0.5) ; /*rgba let us control  the  transparncy*/
+}
+
+/*div {
+    hard coded styling
+    width: 300px;
+    height: 300px;
+    background-color: brown;
+}*/
+
+/* div  { */
+    /*make the elemnt responsive to the screen size*/
+    /* width: 100%; */
+    /* make the  element stop at some specific value and not take the entire screen*/
+    /* max-width: 400px; */
+    /* height :100vh; 100 0f sccreen height */
+    /* background-color: whitesmoke; */
+
+    /* Fonts */
+    /* font-size: 30px;
+    font-weight: 800; */
+    /* you can either use the  */
+    /* font-family: Roboto, Helvetica, sans-serif; */
+
+    /* Border */
+    /* border-width: 4px;
+    border-style: solid;
+    border-color: black; */
+
+    /* or you can */
+    /* border: 4px solid pink */
+/* } */
+
+/* so what if i want to spicify a single elment 
+  we use class 
+  class name should start with dot*/
+.pargraph-1 {
+    color:brown;
+}
+
+.pargraph-2 {
+    color: blue;
+}
+
+/* we can be more specific by using id 
+   but you should notice you can only use id once 
+   id name should start with #*/
+
+#par-first {
+    color: blueviolet;
+}
+
+/* the more specific the more prioritize
+    1- id
+    2- class
+    3- generic 
+    
+    so if you set the same element to differnts styles and specifications
+    it will prioritize the  most specific aka => id > class > generic*/
+
+/* you can use another specification method 
+   >> two classes name */
+
+.pargraph-1.red{
+    color: darkorange;
+}
+
+/* Box model */
+/* content > padding > border > margin */
+/* padding make a space between the border and the content  */
+/* margin makes a space between the entire element "content+padding+border" and the other elements" */
+div.box{
+    width: 200px;
+    border: 8px solid red;
+    padding-top: 24px;
+    padding-left: 24px;
+    margin-top: 24px;
+    margin-left: 30;
+}
+
+.box{
+    /* Top right  bottom left*/
+    padding: 16px 32px 16px 32px;
+}
+
+.box{
+    /* if all the border are of the same size just set one value*/
+    padding: 16px;
+    /* if you set to values the first value would be to the top and the bottom
+     and the second would be to right and left */
+    margin: 16px 32px;
+}
+
+div.box{
+    width: 200px;
+    border: 4px solid red;
+    padding:16px;
+    box-sizing: border-box;
+}

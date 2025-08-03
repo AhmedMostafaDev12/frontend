@@ -1,0 +1,41 @@
+
+/* relative position leave original space of the element empty and positined relative to its normal position*/
+/* absolute postion ignore original sapce and does not follow the page flow and positioned relative to 
+the nearest parent if not  it follows the page*/
+
+/* the absolute position follows the nearest relative parent
+    what i mean by follows  if you set the top to 24px it would be set 24px from the top
+     of the parent not the page*/
+
+body {
+    height: 150vh
+}
+.parent {
+    height: 200px;
+    background-color: blueviolet;
+    position: relative;
+}
+
+.child {
+    width :64px;
+    height: 64px;
+    background-color: brown;
+    position: absolute;
+    bottom: 50%;
+    left: 50%
+}
+
+/* we use position fixed when you want to stick element permenantly 
+   on one position on the screen and never change even if you scroll down the page*/
+.child {
+    width :64px;
+    height: 64px;
+    background-color: brown;
+    position: fixed;
+    top: 0;
+    left: 0
+}
+
+/* position sticky
+    follows the normal flow of the page, untill the user scrolls past a certain point
+    then it will become "posiotn fixed" */

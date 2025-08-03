@@ -1,0 +1,53 @@
+.title {
+    font-size: 52px;
+}
+
+.paragraph {
+    font-size: 24px;
+}
+
+
+/* Media Queries */
+/* this means the adjustments we will do here will only take place if 
+ the screen sizee is smaller than the breakpoint aka 480px */
+@media (max-width: 480px) {
+    .title{
+        font-size: 32px;
+    }
+    .paragraph{
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 640px) {
+    .title{
+        font-size: 36px;
+    }
+    .paragraph{
+        font-size: 24px;
+    }
+}
+
+/* sudo class and element */
+
+button {
+    transition: 300ms;
+}
+/* sudo class by putting a colon ":hover" */
+/* hover add transparncy when stands on the button */
+button:hover {
+    opacity: 30%;
+    padding: 4px;
+}
+
+/* sudo element :: */
+/* before is used to spicify some content to be placed separatly before the element 
+ in this exapmple it will place a text "Hey my name is" with background color and margin 
+  and that's prior to pargraph and does not apply to the paragraph  */
+p::before{
+    /* with sudo element  you should type content even if you leave it empty
+    if you didn't type it you will encounter an error*/
+    content:"Hey my name is";
+    background-color: aquamarine;
+    margin: 20px;
+}
